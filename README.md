@@ -36,6 +36,20 @@ Once text is sent, it is out of your hands. Redaction tools that replace values 
 * Zero network requests. No analytics, no telemetry, no servers. Open the source and check. There is no build step and there are no dependencies.
 * Works on ChatGPT (chatgpt.com and chat.openai.com), Claude, Gemini and Perplexity.
 
+## Use the detector library in your own app
+
+The same detector engine ships as a zero-dependency npm package for apps, agents, and pipelines: detect PII and secrets in text, mask them with reversible placeholders before the text reaches a model, and restore the real values in the model's reply.
+
+```bash
+npm install beforeyoupaste
+```
+
+```js
+const { detect, mask, restore } = require('beforeyoupaste');
+```
+
+The package source lives in the [`npm/`](npm/) folder of this repo. Its `detectors.js` is the same file as the extension's `src/detectors.js`, kept in sync with it.
+
 ## Detector packs
 
 | Pack | What it catches |

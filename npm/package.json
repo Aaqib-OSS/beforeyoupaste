@@ -1,0 +1,55 @@
+{
+  "name": "beforeyoupaste",
+  "version": "1.0.0",
+  "description": "Detect and reversibly mask PII and secrets in text before it reaches an AI chat or a log file. Zero dependencies, local only, works in Node and the browser.",
+  "license": "MIT",
+  "author": "Amir Hussain",
+  "homepage": "https://github.com/aamirtechs/beforeyoupaste",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/aamirtechs/beforeyoupaste.git"
+  },
+  "bugs": {
+    "url": "https://github.com/aamirtechs/beforeyoupaste/issues"
+  },
+  "keywords": [
+    "pii",
+    "redaction",
+    "masking",
+    "secrets",
+    "privacy",
+    "ai",
+    "llm",
+    "prompt",
+    "data-loss-prevention",
+    "gdpr"
+  ],
+  "main": "index.js",
+  "module": "index.mjs",
+  "types": "index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./index.mjs",
+      "require": "./index.js",
+      "default": "./index.js"
+    },
+    "./detectors.js": "./detectors.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "index.mjs",
+    "index.d.ts",
+    "detectors.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node tests/detectors.test.js"
+  },
+  "engines": {
+    "node": ">=14"
+  },
+  "sideEffects": false
+}
